@@ -1,4 +1,4 @@
-# Draft history
+# Changelog
 
 ## 0.4
 

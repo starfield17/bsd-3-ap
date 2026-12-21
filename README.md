@@ -2,11 +2,11 @@
 
 *Three clauses for the software. One for the humans.*
 
-**Anti-Persecution · Draft 0.4** · [License template](LICENSE) · [简体中文](README.zh-CN.md) · [Changes](CHANGELOG.md)
+**Anti-Persecution · 0.4** · [License template](LICENSE) · [简体中文](README.zh-CN.md) · [Changes](CHANGELOG.md)
 
 BSD-3-AP adds one condition to the [BSD 3-Clause License](https://opensource.org/license/bsd-3-clause). It restricts the use of software for political persecution. The same rule applies to a government, its opponents, and anyone acting on their behalf, even when they trade places.
 
-This is a **source-available license proposal**. Its use restriction conflicts with the [Open Source Definition](https://opensource.org/osd), so do not label it `BSD-3-Clause` or OSI-approved. These notes are for discussion and add no terms to the license.
+This is a **source-available license**. Its use restriction conflicts with the [Open Source Definition](https://opensource.org/osd), so do not label it `BSD-3-Clause` or OSI-approved. These notes are for explanation and add no terms to the license.
 
 ## Condition 4
 
@@ -21,7 +21,7 @@ The normative text lives in [LICENSE](LICENSE). Condition 4 reads:
 
 Assume an action constitutes an unintentional violation. If the user stops the violation on the day of discovery and completes all reasonable steps within their control to remedy its effects and prevent recurrence on day 8, rights automatically reinstate on day 8. The clock starts on first discovery, not on receiving notice from a copyright holder. Rights terminate upon violation; during the cure period, there is no general permission to keep using the software—only use strictly necessary to carry out stopping, remediation, and prevention (such as rolling back rules, clearing erroneous flags, or exporting audit records).
 
-| Scenario | How the draft treats it |
+| Scenario | How the license treats it |
 | --- | --- |
 | An operator mistakenly deploys a legacy rule that suppresses peaceful posts by political viewpoint, rolls it back upon discovery, runs the software to clear erroneous flags, and adds release guards by day 8 | Unintentional violation. Strictly necessary use for cleanup is permitted during the cure period; rights automatically reinstate on day 8. |
 | A rogue team member uses the software without authorization to share peaceful protesters' personal data with a third party for retaliation; within 30 days of discovery, the organization stops the use, deletes local copies, notifies affected people, demands third-party deletion, and tightens access controls | Meets the standard of all reasonable steps within the organization's control to remedy effects and prevent recurrence. Deleting only local copies without mitigation would not suffice. |
@@ -43,7 +43,7 @@ Assume an action constitutes an unintentional violation. If the user stops the v
 | Link anonymous critics to real names and home addresses for retaliation | Prohibited even before the addresses are published. |
 | Knowingly train and deliver a classifier specifically to help a platform suppress peaceful dissent | Covered by knowing material assistance; occurring at the training stage does not exempt it. |
 
-Condition 4 governs the use of the licensed software. This draft does not require model weights trained with the software to inherit this license.
+Condition 4 governs the use of the licensed software. This license does not require model weights trained with the software to inherit it.
 
 ## Same rule before and after taking power
 
@@ -60,17 +60,17 @@ Condition 4 governs the use of the licensed software. This draft does not requir
 
 A journalist may match public footage to identify peaceful protesters in order to verify and document abuses. Identification alone is not prohibited by condition 4; performing the same matching for intimidation, punishment, or retaliation is. Qualifying by purpose reduces false positives, at the cost of requiring evidence of purpose when a dispute arises.
 
-## Template, scope, and open questions
+## Template, scope, and boundaries
 
 Replace `<year>` and `<owner>` in the [English template](LICENSE) with the applicable copyright details for work you have authority to license. The template preserves the BSD 3-Clause grant, its three conditions, and its disclaimer verbatim. Conditions 1 and 2 require retaining the list of conditions—which includes condition 4 and its termination and reinstatement paragraph—in source and binary redistributions.
 
-In package manifests (such as `package.json`, `Cargo.toml`, or `pyproject.toml`), use a custom SPDX identifier such as `LicenseRef-BSD-3-AP` (or `LicenseRef-BSD-3-AP-0.4` for this specific draft) rather than `BSD-3-Clause`. Do not overwrite third-party license notices, and check upstream terms separately.
+In package manifests (such as `package.json`, `Cargo.toml`, or `pyproject.toml`), use a custom SPDX identifier such as `LicenseRef-BSD-3-AP` (or `LicenseRef-BSD-3-AP-0.4` for this version) rather than `BSD-3-Clause`. Do not overwrite third-party license notices, and check upstream terms separately.
 
 Keep two practical boundaries in mind:
 
 - **Multi-contributor projects without a CLA**: each contributor typically holds copyright in their own contributions, so express reinstatement after an uncured or intentional violation may require permission from every relevant copyright holder.
-- **Open question for review**: how should first discovery be established within a large organization?
+- **Organizational discovery**: this version does not specify how first discovery is established within a large organization.
 
-This draft has not undergone jurisdiction-specific legal review, and it imposes no standalone political vetting obligation on mere resale or redistribution.
+This license has not undergone jurisdiction-specific legal review, and it imposes no standalone political vetting obligation on mere resale or redistribution.
 
 References: [BSD 3-Clause License](https://opensource.org/license/bsd-3-clause) · [OSI FAQ](https://opensource.org/faq)
