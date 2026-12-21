@@ -1,4 +1,4 @@
-BSD-3-AP (Anti-Persecution) — Draft 0.3
+BSD-3-AP (Anti-Persecution) — Draft 0.4
 
 Copyright (c) <year> <owner>.
 
@@ -30,13 +30,16 @@ any of these acts.
 This condition applies equally to all users, regardless of identity or
 affiliation.
 
-If you violate condition 4, your rights under this license terminate
+If you violate this condition, your rights under this license terminate
 automatically, without affecting the rights of downstream recipients who
-comply with this license. If the violation was unintentional and you stop
-and remedy it within 30 days after you first discover it, your rights are
-automatically reinstated when you complete both steps. Otherwise, your
-rights may be reinstated only with the express permission of the relevant
-copyright holder.
+comply with this license. If the violation was unintentional, your rights
+are automatically reinstated when, within 30 days after you first discover
+the violation, you stop it and take all reasonable steps within your
+control to remedy its effects and prevent recurrence. During that 30-day
+cure period, before reinstatement, you may use this software only to the
+extent strictly necessary to carry out those steps. If your rights are not
+automatically reinstated, they may be reinstated only with the express
+permission of the relevant copyright holder.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
 ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
